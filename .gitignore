@@ -1,0 +1,27 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node / Next
+frontend-react/node_modules/
+frontend-react/.next/
+
+# Local certificates and private keys
+certs/
+services/backend/certs/
+*.key
+*.p12
+*.pfx
+
+# Logs and local artifacts
+*.log
+*.tmp
+*.bak
